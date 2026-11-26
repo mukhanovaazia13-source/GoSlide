@@ -5,6 +5,7 @@
 
     font-family: inherit;
     font-size: 1.6rem;
+    line-height: 1.1;
     color: var(--primary);
     font-weight: 700;
     text-decoration: none;
@@ -37,7 +38,7 @@
 
 
 
-.btn.primary {
+.btn-primary {
     padding: 2.2rem 2.5rem;
 
     background-color: var(--primary);

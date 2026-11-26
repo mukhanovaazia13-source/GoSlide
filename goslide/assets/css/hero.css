@@ -56,6 +56,10 @@
 
 .hero-list-text {
     margin-left: 0;
+
+    font-weight: 800;
+    font-size: 3.2rem;
+    color: var(--light);
 }
 
 .hero-list--right {
